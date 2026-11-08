@@ -98,7 +98,7 @@ CSV imports must contain these column names:
 ```csv
 name,roll_number,class_name,physics,chemistry,mathematics
 Aarav Sharma,CSE001,First Year,88,91,84
-Mira Das,CSE002,First Year,76,82,89
+Mira ,CSE002,First Year,76,82,89
 ```
 
 Roll numbers must be unique. Invalid rows are skipped and reported, while valid rows are imported. Exporting creates a CSV that can be opened in Excel, LibreOffice Calc, or Google Sheets.
